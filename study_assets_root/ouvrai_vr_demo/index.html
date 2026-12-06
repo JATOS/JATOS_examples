@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VR Target Touch</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="jatos.js"></script>
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <main>
+    <h1>VR Target Touch</h1>
+    <p>Touch each of the three colored spheres with the white tip of either controller and press its trigger.</p>
+    <div class="controls">
+      <button id="enter" disabled>Enter VR</button>
+      <button id="preview" disabled>Try with a mouse</button>
+      <button id="retry" hidden>Retry saving</button>
+    </div>
+    <p id="status" role="status">Connecting to JATOS…</p>
+    <div id="scene" hidden></div>
+    <footer>Adapted from the <a href="https://github.com/EvanCesanek/Ouvrai/tree/5b5ca35/templates/vr-gen">Ouvrai reaching template</a>.</footer>
+  </main>
+</body>
+</html>

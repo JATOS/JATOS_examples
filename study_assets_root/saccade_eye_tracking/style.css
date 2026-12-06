@@ -1,0 +1,12 @@
+body { background: #f1f5f9; color: #17283e; margin: 0; }
+.jspsych-display-element { font-family: system-ui, sans-serif; font-size: 18px; }
+.jspsych-content { max-width: 760px; }
+.intro { text-align: left; line-height: 1.65; }
+h1 { font-size: 30px; line-height: 1.2; }
+.eyebrow { color: #087c85; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.jspsych-btn { border-radius: 8px; padding: 10px 24px; }
+.target { position: fixed; width: 54px; height: 54px; transform: translate(-50%, -50%); border: 3px solid #087c85; border-radius: 50%; display: grid; place-items: center; }
+.target::after { content: ""; width: 16px; height: 16px; border-radius: 50%; background: #087c85; }
+.fixation { font-size: 44px; }
+.plot { display: block; width: min(680px, 85vw); height: auto; margin: 16px auto; border: 1px solid #bccbd9; border-radius: 8px; background: white; }
+.note { font-size: 14px; color: #516278; }
