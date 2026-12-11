@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Proxy Example — Anthropic</title><link rel="stylesheet" href="style.css">
+<script src="jatos.js"></script><script src="example.js" defer></script></head>
+<body data-provider="anthropic"><main>
+<h1>AI Proxy Example — Anthropic</h1>
+<p>Configure Anthropic in JATOS under <strong>AI providers</strong>, enable the proxy, and set its API key there.</p>
+<p class="hint">These examples expect an API base path of <code>/v1/</code>.
+If your base path already includes the endpoint (for example <code>/v1/messages</code>),
+leave the corresponding endpoint suffix empty. Models can be changed to one available to your account.
+Each generation uses one proxy call and may incur provider charges.</p>
+<section class="card settings">
+<label>Text model<input id="model" value="claude-sonnet-4-6"></label>
+<label>Text endpoint suffix<input id="textPath" value="messages"></label>
+<label>Prompt<textarea id="prompt" rows="3">Write a short, friendly greeting.</textarea></label>
+<label>Maximum output tokens<input id="maxTokens" type="number" min="1" step="1" value="256"></label>
+</section>
+<div class="toolbar"><button data-action="text" disabled>Generate text</button>
+<button data-action="clear" class="secondary" disabled>Clear</button>
+<button data-action="end" class="secondary" disabled>Finish Study</button></div>
+<p id="status" role="status">Waiting for JATOS…</p>
+<div id="output" aria-live="polite"></div>
+</main></body></html>

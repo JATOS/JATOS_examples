@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Proxy Example — Gemini</title><link rel="stylesheet" href="style.css">
+<script src="jatos.js"></script><script src="example.js" defer></script></head>
+<body data-provider="gemini"><main>
+<h1>AI Proxy Example — Gemini</h1>
+<p>Configure Gemini in JATOS under <strong>AI providers</strong>, enable the proxy, and set its API key there.</p>
+<p class="hint">These examples expect an API base path of <code>/v1/</code>.
+If your base path already includes the endpoint (for example <code>/v1/models/{model}:generateContent</code>),
+leave the corresponding endpoint suffix empty. Models can be changed to one available to your account.
+Each generation uses one proxy call and may incur provider charges.</p>
+<section class="card settings">
+<label>Text model<input id="model" value="gemini-3.8-flash"></label>
+<label>Text endpoint suffix<input id="textPath" value="models/{model}:generateContent"></label>
+<label>Prompt<textarea id="prompt" rows="3">Write a short, friendly greeting.</textarea></label>
+<p class="hint">The endpoint suffix uses <code>{model}</code> as a placeholder for the Text model above.</p>
+</section>
+<div class="toolbar"><button data-action="text" disabled>Generate text</button>
+<button data-action="clear" class="secondary" disabled>Clear</button>
+<button data-action="end" class="secondary" disabled>Finish Study</button></div>
+<p id="status" role="status">Waiting for JATOS…</p>
+<div id="output" aria-live="polite"></div>
+</main></body></html>

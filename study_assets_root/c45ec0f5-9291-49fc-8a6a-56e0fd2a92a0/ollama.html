@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Proxy Example — Ollama</title><link rel="stylesheet" href="style.css">
+<script src="jatos.js"></script><script src="example.js" defer></script></head>
+<body data-provider="ollama"><main>
+<h1>AI Proxy Example — Ollama</h1>
+<p>Enable Ollama in JATOS under <strong>AI providers</strong>. No API key is needed.
+An administrator must set <code>jatos.ai.ollama.proxy.serverUrl</code> to the Ollama server address,
+for example <code>http://localhost:11434</code> when it runs on the same machine as JATOS.</p>
+<p class="hint">These examples expect an API base path of <code>/api/</code>.
+If your base path already includes the endpoint (for example <code>/api/chat</code>),
+leave the corresponding endpoint suffix empty. Use a model downloaded on that Ollama server, for example with <code>ollama pull gemma3:1b</code>.
+Each generation uses one proxy call. Responses are returned without streaming.</p>
+<section class="card settings">
+<label>Text model<input id="model" value="gemma3:1b"></label>
+<label>Text endpoint suffix<input id="textPath" value="chat"></label>
+<label>Prompt<textarea id="prompt" rows="3">Write a short, friendly greeting.</textarea></label>
+</section>
+<div class="toolbar"><button data-action="text" disabled>Generate text</button>
+<button data-action="clear" class="secondary" disabled>Clear</button>
+<button data-action="end" class="secondary" disabled>Finish Study</button></div>
+<p id="status" role="status">Waiting for JATOS…</p>
+<div id="output" aria-live="polite"></div>
+</main></body></html>

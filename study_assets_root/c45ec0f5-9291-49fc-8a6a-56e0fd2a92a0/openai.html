@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Proxy Example — OpenAI</title><link rel="stylesheet" href="style.css">
+<script src="jatos.js"></script><script src="example.js" defer></script></head>
+<body data-provider="openai"><main>
+<h1>AI Proxy Example — OpenAI</h1>
+<p>Configure OpenAI in JATOS under <strong>AI providers</strong>, enable the proxy, and set its API key there.</p>
+<p class="hint">These examples expect an API base path of <code>/v1/</code>.
+If your base path already includes the endpoint (for example <code>/v1/responses</code>),
+leave the corresponding endpoint suffix empty. Models can be changed to one available to your account.
+Each generation uses one proxy call and may incur provider charges.</p>
+<section class="card settings">
+<label>Text model<input id="model" value="gpt-4.1-mini"></label>
+<label>Text endpoint suffix<input id="textPath" value="responses"></label>
+<label>Prompt<textarea id="prompt" rows="3">Write a short, friendly greeting.</textarea></label>
+<label>Speech model<input id="speechModel" value="tts-1"></label>
+<label>Speech endpoint suffix<input id="speechPath" value="audio/speech"></label>
+<label>Image model<input id="imageModel" value="gpt-image-1.5"></label>
+<label>Image endpoint suffix<input id="imagePath" value="images/generations"></label>
+</section>
+<div class="toolbar"><button data-action="text" disabled>Generate text</button><button data-action="speech" disabled>Generate speech</button><button data-action="image" disabled>Generate image</button>
+<button data-action="clear" class="secondary" disabled>Clear</button>
+<button data-action="end" class="secondary" disabled>Finish Study</button></div>
+<p id="status" role="status">Waiting for JATOS…</p>
+<div id="output" aria-live="polite"></div>
+</main></body></html>
